@@ -1,0 +1,9 @@
+
+===== HIERARCHICAL finished in 80.5s =====
+Usage metrics: total_tokens=85374 prompt_tokens=52376 cached_prompt_tokens=0 completion_tokens=32998 reasoning_tokens=0 cache_creation_tokens=0 successful_requests=42
+Plan saved to: C:\Users\Aryan Nair\OneDrive\Desktop\Agentic AI\CrewAI-Placement-Crew\outputs\riya_plan_hierarchical.md
+
+Callback trace:
+[10:44:42] TASK DONE  agent='Placement Officer' task='Extract top 5 skills' chars=823
+[10:44:53] TASK DONE  agent='Placement Officer' task='Skill gap analysis' chars=3422
+[10:45:54] TASK DONE  agent='Placement Officer' task='Two-week study plan' chars=5303

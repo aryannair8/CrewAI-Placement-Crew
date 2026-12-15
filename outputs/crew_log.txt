@@ -1,0 +1,212 @@
+﻿=== SEQUENTIAL RUN LOG ===
+2026-12-15 10:46:53: task_name="Extract top 5 skills", task="Read this job description and extract the 5 most important skills:
+Data Analyst - Fresher (Acme Retail Analytics)
+We are looking for a Data Analyst to turn sales and customer data into insight.
+Responsibilities: write SQL queries (joins, GROUP BY, window functions) on
+relational databases; clean and analyse data with Python (pandas, numpy);
+build dashboards in Power BI or Tableau; use advanced Excel (pivot tables,
+lookups); apply basic statistics (averages, distributions, A/B testing) and
+present findings clearly to non-technical managers.", agent="Job Market Analyst", status="started"
+2026-12-15 10:49:47: task_name="Extract top 5 skills", task="Read this job description and extract the 5 most important skills:
+Data Analyst - Fresher (Acme Retail Analytics)
+We are looking for a Data Analyst to turn sales and customer data into insight.
+Responsibilities: write SQL queries (joins, GROUP BY, window functions) on
+relational databases; clean and analyse data with Python (pandas, numpy);
+build dashboards in Power BI or Tableau; use advanced Excel (pivot tables,
+lookups); apply basic statistics (averages, distributions, A/B testing) and
+present findings clearly to non-technical managers.", agent="Job Market Analyst", status="completed", output="1. **SQL (joins, GROUP BY, window functions)** â€“ Enables extraction and transformation of sales and customer data from relational databases, the core of the analystâ€™s daily work.  
+2. **Python (pandas, numpy)** â€“ Provides powerful dataâ€‘cleaning and analytical capabilities needed to manipulate large datasets and perform calculations efficiently.  
+3. **Data Visualization (Powerâ€¯BI or Tableau)** â€“ Allows creation of interactive dashboards that translate insights into actionable visuals for business stakeholders.  
+4. **Advanced Excel (pivot tables, lookups)** â€“ Offers quick, adâ€‘hoc analysis and reporting, essential for rapid insight delivery to nonâ€‘technical managers.  
+5. **Basic Statistics (averages, distributions, A/B testing)** â€“ Supplies the methodological foundation to interpret data trends, validate hypotheses, and support dataâ€‘driven decision making."
+2026-12-15 10:49:47: task_name="Skill gap analysis", task="Compare the 5 skills with this candidate profile and list the gaps by priority (highest first):
+Riya, final-year student. Knows: Python basics (loops, functions,
+lists), SQL basics (SELECT, WHERE, simple GROUP BY), Excel (formulas, charts).
+Does not know: pandas, joins/window functions, Power BI/Tableau, statistics.
+Available: 2 weeks, about 3 hours per day.", agent="Skill Gap Advisor", status="started"
+2026-12-15 10:49:49: task_name="Skill gap analysis", task="Compare the 5 skills with this candidate profile and list the gaps by priority (highest first):
+Riya, final-year student. Knows: Python basics (loops, functions,
+lists), SQL basics (SELECT, WHERE, simple GROUP BY), Excel (formulas, charts).
+Does not know: pandas, joins/window functions, Power BI/Tableau, statistics.
+Available: 2 weeks, about 3 hours per day.", agent="Skill Gap Advisor", status="completed", output="**Skillâ€‘Gap Prioritisation for Riya (2â€¯weeks, ~3â€¯hrs/day)**  
+
+| # | Skill (required component) | Riyaâ€™s Current Level* | Specific Gap(s) | Priority |
+|---|----------------------------|-----------------------|-----------------|----------|
+| 1 | **SQL â€“ joins & window functions** (beyond basic SELECT/WHERE/GROUPâ€¯BY) | **Basic** â€“ knows SELECT, WHERE, simple GROUPâ€¯BY | â€¢ INNER / LEFT / RIGHT joins  <br>â€¢ UNION / subâ€‘queries  <br>â€¢ Window functions (OVER, ROW_NUMBER, PARTITION BY) | **High** |
+| 2 | **Python â€“ pandas & numpy** (dataâ€‘cleaning & analysis) | **Basic** â€“ knows Python syntax (loops, functions, lists) | â€¢ pandas DataFrames (read/write, filtering, grouping, merging) <br>â€¢ numpy arrays & vectorised operations | **High** |
+| 3 | **Data Visualization â€“ Powerâ€¯BI / Tableau** | **None** â€“ no exposure to either tool | â€¢ Building interactive dashboards <br>â€¢ Connecting to data sources (SQL, CSV) <br>â€¢ Basic chart types, filters, calculated fields | **High** |
+| 4 | **Advanced Excel â€“ pivot tables & lookâ€‘ups** | **Basic** â€“ comfortable with formulas & charts | â€¢ Pivot tables (row/column/value fields, slicers) <br>â€¢ VLOOKUP / XLOOKUP / INDEXâ€‘MATCH <br>â€¢ Conditional formatting for insights | **Medium** |
+| 5 | **Basic Statistics** (averages, distributions, A/B testing) | **None** â€“ no statistical concepts covered | â€¢ Descriptive stats (mean, median, stdâ€‘dev) <br>â€¢ Understanding normal distribution & variance <br>â€¢ Simple hypothesis testing / Aâ€‘B test design | **Medium** |
+
+\*Levels are expressed as **None** (no knowledge), **Basic** (foundational awareness but not functional), or **Ok** (competent to use independently).  
+
+**Why this ordering?**  
+- **Highâ€‘priority gaps** (SQL joins/window functions, pandas/numpy, visualization tools) are core to a dataâ€‘analystâ€™s daily workflow: extracting, transforming, and communicating data.  
+- **Mediumâ€‘priority gaps** (advanced Excel features and basic statistics) enhance analytical depth and speed but can be built after the core competencies, especially given the limited 2â€‘week window.  
+
+Riya should allocate her 3â€‘hour daily study blocks roughly as:  
+
+1. **Daysâ€¯1â€‘4:** SQL joins & window functions (â‰ˆâ€¯12â€¯hrs)  
+2. **Daysâ€¯5â€‘8:** Python pandas & numpy (â‰ˆâ€¯12â€¯hrs)  
+3. **Daysâ€¯9â€‘11:** Powerâ€¯BI (or Tableau) fundamentals (â‰ˆâ€¯9â€¯hrs)  
+4. **Dayâ€¯12:** Advanced Excel (pivot tables, lookâ€‘ups) (â‰ˆâ€¯3â€¯hrs)  
+5. **Daysâ€¯13â€‘14:** Basic statistics concepts & quickâ€‘apply exercises (â‰ˆâ€¯6â€¯hrs)  
+
+This schedule respects the priority order while fitting the 2â€‘week, 3â€‘hrsâ€‘perâ€‘day constraint."
+2026-12-15 10:49:49: task_name="Two-week study plan", task="Using the prioritised gaps, write a day-wise 2-week (Day 1 to Day 14) study plan for Riya, about 3 hours per day. Profile:
+Riya, final-year student. Knows: Python basics (loops, functions,
+lists), SQL basics (SELECT, WHERE, simple GROUP BY), Excel (formulas, charts).
+Does not know: pandas, joins/window functions, Power BI/Tableau, statistics.
+Available: 2 weeks, about 3 hours per day.", agent="Study Plan Coach", status="started"
+2026-12-15 10:49:52: task_name="Two-week study plan", task="Using the prioritised gaps, write a day-wise 2-week (Day 1 to Day 14) study plan for Riya, about 3 hours per day. Profile:
+Riya, final-year student. Knows: Python basics (loops, functions,
+lists), SQL basics (SELECT, WHERE, simple GROUP BY), Excel (formulas, charts).
+Does not know: pandas, joins/window functions, Power BI/Tableau, statistics.
+Available: 2 weeks, about 3 hours per day.", agent="Study Plan Coach", status="completed", output="## Weekâ€¯1  
+
+| Day | Topic & Learning Goal | Handsâ€‘on Practice (â‰ˆâ€¯3â€¯hrs) |
+|-----|-----------------------|-----------------------------|
+| **Dayâ€¯1** | **SQL â€“ Join fundamentals** (INNER, LEFT, RIGHT) | Load two CSV tables into a local SQLite DB, write queries that join them using each join type, and export the results to CSV. |
+| **Dayâ€¯2** | **SQL â€“ UNION & Subâ€‘queries** | Create a small â€œsalesâ€ and â€œreturnsâ€ table, use UNIONâ€¯ALL to combine them, then write a correlated subâ€‘query to pull the latest order per customer. |
+| **Dayâ€¯3** | **SQL â€“ Window functions â€“ basics** (OVER, ROW_NUMBER) | Using the same DB, add a â€œrankâ€ column with `ROW_NUMBER() OVER (ORDER BY amount DESC)` and compute running totals with `SUM() OVER (PARTITION BY region ORDER BY date)`. |
+| **Dayâ€¯4** | **SQL â€“ Advanced window functions** (PARTITION BY, LAG/LEAD) | Write queries that calculate monthâ€‘overâ€‘month growth with `LAG()`, and a â€œtopâ€‘3 products per categoryâ€ query using `ROW_NUMBER()` partitioned by category. |
+| **Dayâ€¯5** | **Python â€“ Intro to NumPy** (arrays, vectorised ops) | Install NumPy, create arrays, perform elementâ€‘wise arithmetic, compute basic stats (`mean`, `std`), and solve a small â€œsalesâ€‘growthâ€ calculation without loops. |
+| **Dayâ€¯6** | **Python â€“ pandas basics** (Series, DataFrames, I/O) | Load the CSVs used in SQL days into pandas (`read_csv`), explore `.head()`, `.info()`, and save a cleaned version with `to_csv`. |
+| **Dayâ€¯7** | **pandas â€“ Filtering, grouping & aggregation** | Perform `df[df['region']=='East']`, group by `product` and compute sum/average sales, then pivot with `pivot_table`. |
+| **Dayâ€¯8** | **pandas â€“ Merging & advanced manipulation** | Replicate the SQL joins using `pd.merge` (inner, left, right), practice `concat`/`union`, and reshape data with `melt` and `pivot`. |
+
+## Weekâ€¯2  
+
+| Day | Topic & Learning Goal | Handsâ€‘on Practice (â‰ˆâ€¯3â€¯hrs) |
+|-----|-----------------------|-----------------------------|
+| **Dayâ€¯9** | **Powerâ€¯BI â€“ Getting started** (install, UI, connecting data) | Import the cleaned CSVs, create a simple data model, and build a basic report page with a table and a bar chart. |
+| **Dayâ€¯10** | **Powerâ€¯BI â€“ Visualisation fundamentals** (charts, slicers, filters) | Add line, stacked column, and map visuals; use slicers to filter by date and region; apply conditional formatting. |
+| **Dayâ€¯11** | **Powerâ€¯BI â€“ Calculated columns & measures** (DAX basics) | Write DAX formulas for `Total Sales`, `YoY Growth`, and a dynamic rank measure; embed them in a dashboard with tooltips. |
+| **Dayâ€¯12** | **Advanced Excel â€“ Pivot tables & lookâ€‘ups** | Build a pivot table from the same CSV data, add slicers, create calculated fields; practice VLOOKUP/XLOOKUP and INDEXâ€‘MATCH to enrich a sheet. |
+| **Dayâ€¯13** | **Basic Statistics â€“ Descriptive metrics** | Using pandas/NumPy, compute mean, median, mode, variance, and standard deviation for sales; plot a histogram and a boxâ€‘plot in Powerâ€¯BI. |
+| **Dayâ€¯14** | **Basic Statistics â€“ Hypothesis testing & A/B design** | Simulate two groups of conversion data, run a twoâ€‘sample tâ€‘test in Python (`scipy.stats.ttest_ind`), interpret pâ€‘value, and draft a oneâ€‘page A/B test plan. |
+
+---
+
+### Final Checklist  
+
+- [ ] Can write **SQL joins** (inner/left/right) and **UNION/subâ€‘queries** confidently.  
+- [ ] Able to use **window functions** (`ROW_NUMBER`, `LAG/LEAD`, `PARTITION BY`).  
+- [ ] Comfortable with **NumPy arrays** and vectorised calculations.  
+- [ ] Proficient in **pandas**: loading data, filtering, grouping, merging, and reshaping.  
+- [ ] Built a **Powerâ€¯BI dashboard** with multiple visual types, slicers, and DAX measures.  
+- [ ] Created **Excel pivot tables**, used **VLOOKUP/XLOOKUP/INDEXâ€‘MATCH**, and applied conditional formatting.  
+- [ ] Understands core **descriptive statistics** and can compute them in Python.  
+- [ ] Can design and evaluate a simple **A/B test** using hypothesis testing.  
+
+*After completing the 14â€‘day plan, Riya will have closed the highâ€‘priority gaps and gained a functional foundation in the mediumâ€‘priority skills, ready to tackle realâ€‘world dataâ€‘analysis projects.*"
+
+=== HIERARCHICAL RUN LOG ===
+2026-12-15 10:44:34: task_name="Extract top 5 skills", task="Read this job description and extract the 5 most important skills:
+Data Analyst - Fresher (Acme Retail Analytics)
+We are looking for a Data Analyst to turn sales and customer data into insight.
+Responsibilities: write SQL queries (joins, GROUP BY, window functions) on
+relational databases; clean and analyse data with Python (pandas, numpy);
+build dashboards in Power BI or Tableau; use advanced Excel (pivot tables,
+lookups); apply basic statistics (averages, distributions, A/B testing) and
+present findings clearly to non-technical managers.", agent="Placement Officer", status="started"
+2026-12-15 10:44:42: task_name="Extract top 5 skills", task="Read this job description and extract the 5 most important skills:
+Data Analyst - Fresher (Acme Retail Analytics)
+We are looking for a Data Analyst to turn sales and customer data into insight.
+Responsibilities: write SQL queries (joins, GROUP BY, window functions) on
+relational databases; clean and analyse data with Python (pandas, numpy);
+build dashboards in Power BI or Tableau; use advanced Excel (pivot tables,
+lookups); apply basic statistics (averages, distributions, A/B testing) and
+present findings clearly to non-technical managers.", agent="Placement Officer", status="completed", output="1. **SQL (joins,â€¯GROUPâ€¯BY, window functions)** â€“ Enables you to extract, combine, and aggregate data directly from relational databases, which is the foundation of any analysis.  
+2. **Python (pandas,â€¯numpy)** â€“ Provides powerful tools for cleaning, transforming, and performing calculations on large datasets efficiently.  
+3. **Dataâ€‘visualization tools (Powerâ€¯BI or Tableau)** â€“ Lets you build interactive dashboards that translate raw results into actionable insights for business stakeholders.  
+4. **Advanced Excel (pivot tables, lookups, formulas)** â€“ Offers a quick, familiar platform for adâ€‘hoc analysis and reporting when data volumes are moderate.  
+5. **Basic statistics & A/B testing** â€“ Supplies the quantitative rigor needed to interpret patterns, compare experiments, and make evidenceâ€‘based recommendations."
+2026-12-15 10:44:42: task_name="Skill gap analysis", task="Compare the 5 skills with this candidate profile and list the gaps by priority (highest first):
+Riya, final-year student. Knows: Python basics (loops, functions,
+lists), SQL basics (SELECT, WHERE, simple GROUP BY), Excel (formulas, charts).
+Does not know: pandas, joins/window functions, Power BI/Tableau, statistics.
+Available: 2 weeks, about 3 hours per day.", agent="Placement Officer", status="started"
+2026-12-15 10:44:53: task_name="Skill gap analysis", task="Compare the 5 skills with this candidate profile and list the gaps by priority (highest first):
+Riya, final-year student. Knows: Python basics (loops, functions,
+lists), SQL basics (SELECT, WHERE, simple GROUP BY), Excel (formulas, charts).
+Does not know: pandas, joins/window functions, Power BI/Tableau, statistics.
+Available: 2 weeks, about 3 hours per day.", agent="Placement Officer", status="completed", output="**Riya â€“ 2â€‘Week Gapâ€‘Analysis for Core Dataâ€‘Analyst Skills**
+
+| # | Skill (required) | Riyaâ€™s current level* | Specific gap(s) to close | Priority (High / Medium / Low) |
+|---|------------------|-----------------------|---------------------------|--------------------------------|
+| 1 | **SQL â€“ joins, GROUPâ€¯BY, window functions** | **Basic** â€“ can write simple SELECT, WHERE, simple GROUPâ€¯BY | â€¢ INNER / LEFT / RIGHT / FULL joins  <br>â€¢ Complex GROUPâ€¯BY (HAVING, multiple aggregations) <br>â€¢ Window functions (OVER, ROW_NUMBER, LAG/LEAD, cumulative sums) | **High** â€“ essential for extracting & combining data from relational databases; must be mastered early. |
+| 2 | **Python â€“ pandas, numpy** | **Basic** â€“ knows Python syntax (loops, functions, lists) | â€¢ pandas DataFrame manipulation (read/write, filtering, merging, reshaping) <br>â€¢ numpy arrays & vectorised operations <br>â€¢ Dataâ€‘cleaning patterns (missingâ€‘value handling, type conversion) | **High** â€“ core for data cleaning & transformation on larger datasets; cannot be skipped. |
+| 3 | **Basic statistics & A/B testing** | **None** | â€¢ Descriptive statistics (mean, median, variance, stdâ€‘dev) <br>â€¢ Probability basics & distributions <br>â€¢ Hypothesis testing (tâ€‘test, chiâ€‘square) <br>â€¢ Designing & analysing A/B experiments (sample size, confidence intervals) | **High** â€“ quantitative reasoning is a nonâ€‘negotiable part of an analystâ€™s toolkit. |
+| 4 | **Dataâ€‘visualisation tools (Powerâ€¯BI or Tableau)** | **None** | â€¢ Tool UI & connecting to data sources <br>â€¢ Building basic charts & interactive dashboards <br>â€¢ Applying visualâ€‘design best practices (colour, layout, storytelling) | **Medium** â€“ important for communicating insights, but can be learned after the three â€œhighâ€ gaps given the 2â€‘week window. |
+| 5 | **Advanced Excel (pivot tables, lookâ€‘ups, advanced formulas)** | **Basic** â€“ knows formulas & charts | â€¢ Pivot tables & slicers <br>â€¢ VLOOKUP / XLOOKUP / INDEXâ€‘MATCH <br>â€¢ Array formulas, conditional aggregation, data model (Powerâ€¯Query) | **Low** â€“ useful for adâ€‘hoc work, but less critical than SQL, Python, and statistics for a modern analyst role. |
+
+\* **Proficiency scale** used:  
+- **None** â€“ no exposure at all.  
+- **Basic** â€“ understands fundamentals but cannot apply the advanced features required for the role.  
+- **Ok** â€“ can perform the skill independently (not applicable here).  
+
+### Quick Action Plan (â‰ˆâ€¯42â€¯hrs total, 3â€¯hrs/day)
+
+| Week | Focus (hrs) | Skill(s) | Target outcome |
+|------|-------------|----------|-----------------|
+| **Dayâ€¯1â€‘5** (15â€¯hrs) | 3â€¯hrs each day | **SQL** (joins & window functions) | Write queries that join â‰¥â€¯2 tables, use at least one window function. |
+| **Dayâ€¯6â€‘10** (15â€¯hrs) | 3â€¯hrs each day | **Python (pandas/numpy)** | Load a CSV, clean it, perform aggregations, export results. |
+| **Dayâ€¯11â€‘12** (6â€¯hrs) | 3â€¯hrs each day | **Statistics & A/B testing** | Conduct a simple A/B test analysis (calculate lift, pâ€‘value). |
+| **Dayâ€¯13** (3â€¯hrs) | 3â€¯hrs | **Dataâ€‘viz (Powerâ€¯BI/Tableau)** | Build a 1â€‘page dashboard using a prepared dataset. |
+| **Dayâ€¯14** (3â€¯hrs) | 3â€¯hrs | **Advanced Excel** (quick refresh) | Create a pivot table & a VLOOKUPâ€‘based report. |
+
+Prioritising the **High**â€‘priority gaps first ensures Riya gains the core technical foundation (SQL, Python, statistics) within her limited time, while still getting functional exposure to visualization and a quick Excel refresher."
+2026-12-15 10:44:53: task_name="Two-week study plan", task="Using the prioritised gaps, write a day-wise 2-week (Day 1 to Day 14) study plan for Riya, about 3 hours per day. Profile:
+Riya, final-year student. Knows: Python basics (loops, functions,
+lists), SQL basics (SELECT, WHERE, simple GROUP BY), Excel (formulas, charts).
+Does not know: pandas, joins/window functions, Power BI/Tableau, statistics.
+Available: 2 weeks, about 3 hours per day.", agent="Placement Officer", status="started"
+2026-12-15 10:45:54: task_name="Two-week study plan", task="Using the prioritised gaps, write a day-wise 2-week (Day 1 to Day 14) study plan for Riya, about 3 hours per day. Profile:
+Riya, final-year student. Knows: Python basics (loops, functions,
+lists), SQL basics (SELECT, WHERE, simple GROUP BY), Excel (formulas, charts).
+Does not know: pandas, joins/window functions, Power BI/Tableau, statistics.
+Available: 2 weeks, about 3 hours per day.", agent="Placement Officer", status="completed", output="## ðŸ“š 2â€‘Week Study Plan for Riya  
+
+**Goal:** Close the highâ€‘priority skill gaps (SQL joins & window functions, Pythonâ€¯pandas/numpy, basic statistics & A/B testing) and get handsâ€‘on exposure to dataâ€‘visualisation tools and advanced Excel.  
+**Time:** ~3â€¯hours per day  
+
+---
+
+### **Weekâ€¯1 â€“ Data Foundations (SQL â†’ Python)**  
+
+| Day | Topic & Learning Focus | Practical Task (â‰ˆâ€¯3â€¯hrs) |
+|-----|------------------------|--------------------------|
+| **Dayâ€¯1** | **SQL â€“ Review & Inner/Left Joins** | Refresh SELECT, WHERE, GROUPâ€¯BY on the â€œChinookâ€ sample DB. Write **5 innerâ€‘join** and **5 leftâ€‘join** queries joining `Customers`, `Invoices`, and `InvoiceLines`. Verify results with a quick spreadsheet export. |
+| **Dayâ€¯2** | **SQL â€“ Right/Full Outer Joins & Selfâ€‘Joins** | Study syntax for RIGHT/FULL OUTER joins (PostgreSQL/SQL Server). Build **3 rightâ€‘join** and **2 fullâ€‘outerâ€‘join** queries on a â€œSalesâ€ dataset (orders â†” returns). Create a **selfâ€‘join** to find duplicate customer records. |
+| **Dayâ€¯3** | **SQL â€“ UNION, INTERSECT, EXCEPT** | Learn set operators and when to use them. Write **2 UNION ALL**, **1 INTERSECT**, and **1 EXCEPT** queries combining `OnlineOrders` and `InStoreOrders`. |
+| **Dayâ€¯4** | **SQL â€“ Window Functions (PARTITION BY, ORDER BY)** | Watch a 20â€‘min tutorial on `ROW_NUMBER()`, `RANK()`, `SUM() OVER()`. Implement **3 windowâ€‘function** queries: running total of sales, ranking customers by spend, and moving average of daily revenue. |
+| **Dayâ€¯5** | **SQL â€“ Advanced Window Functions & CTEs** | Practice `LAG()`, `LEAD()`, `NTILE()`. Write a query using a **CTE** to calculate monthâ€‘overâ€‘month growth with `LAG()`. Export results and create a quick bar chart in Excel to visualise growth. |
+| **Dayâ€¯6** | **Python â€“ NumPy Basics** | Install Anaconda, open Jupyter Notebook. Follow a NumPy cheatâ€‘sheet: create arrays, slicing, broadcasting. **Task:** Solve 5 small problems (e.g., compute rowâ€‘wise means, elementâ€‘wise multiplication, reshape a 1â€‘D array to 2â€‘D). |
+| **Dayâ€¯7** | **Python â€“ pandas Intro (Series & DataFrames)** | Load the CSV version of the â€œChinookâ€ DB into a DataFrame. Practice selecting columns, filtering rows, and basic aggregation (`groupby`). **Task:** Reâ€‘create one of the Dayâ€¯2 SQL join results using `merge`. |
+| **Dayâ€¯8** | **pandas â€“ Data Cleaning & Transformation** | Handle missing values (`fillna`, `dropna`), datatype conversion, and duplicate removal. **Task:** Clean a messy â€œCustomerFeedbackâ€ CSV (nulls, inconsistent dates) and produce a tidy DataFrame. |
+| **Dayâ€¯9** | **pandas â€“ Advanced Indexing & Multiâ€‘Index** | Learn `.loc`, `.iloc`, boolean indexing, and hierarchical indexing. **Task:** Build a multiâ€‘index DataFrame for sales by `Region â†’ Product â†’ Month` and retrieve a slice (e.g., all sales for â€œEastâ€ region in Q1). |
+| **Dayâ€¯10** | **pandas â€“ Time Series & Grouped Operations** | Parse dates, set index, resample, rolling windows. **Task:** Using a â€œWebTrafficâ€ dataset, compute daily visitors, 7â€‘day rolling average, and monthâ€‘end totals; plot the series with Matplotlib. |
+
+---
+
+### **Weekâ€¯2 â€“ Statistics, Visualisation & Polish**
+
+| Day | Topic & Learning Focus | Practical Task (â‰ˆâ€¯3â€¯hrs) |
+|-----|------------------------|--------------------------|
+| **Dayâ€¯11** | **Basic Statistics â€“ Descriptive Measures** | Review mean, median, mode, variance, stdâ€‘dev, percentiles. Using pandas, calculate these metrics for the â€œSalesâ€ dataset (overall & per product). |
+| **Dayâ€¯12** | **A/B Testing & Hypothesis Testing** | Learn concepts: null hypothesis, pâ€‘value, confidence interval, tâ€‘test, chiâ€‘square. **Task:** Simulate an A/B test (e.g., two landingâ€‘page versions) with synthetic data; run an independentâ€‘samples tâ€‘test in Python (`scipy.stats.ttest_ind`) and interpret the result. |
+| **Dayâ€¯13** | **Data Visualisation â€“ Powerâ€¯BI (or Tableau) Intro** | Install Powerâ€¯BI Desktop (free) and connect to the cleaned â€œSalesâ€ CSV. Build a **simple dashboard**: (1) bar chart of sales by product, (2) line chart of monthly revenue, (3) slicer for region. Export the report as a PDF. |
+| **Dayâ€¯14** | **Advanced Excel â€“ PivotTables, Power Query, & Dashboard** | Refresh PivotTable creation, calculated fields, and slicers. Use Power Query to import the same â€œSalesâ€ CSV, perform a merge (like SQL join) and clean data. **Task:** Assemble a oneâ€‘page Excel dashboard mirroring the Powerâ€¯BI visuals (sales by product, trend line, region filter). |
+
+---
+
+## âœ… Final Checklist â€“ What Riya Will Have Accomplished  
+
+- **SQL:** Comfortable writing inner, left, right, full, selfâ€‘joins; set operators; CTEs; and window functions (ROW_NUMBER, RANK, LAG/LEAD, running totals).  
+- **Python:** Proficient with NumPy arrays and core pandas operations (loading, cleaning, merging, multiâ€‘indexing, timeâ€‘series).  
+- **Statistics:** Able to compute descriptive stats, conduct a basic A/B test, and interpret pâ€‘values/confidence intervals.  
+- **Data Visualisation:** Built a functional Powerâ€¯BI (or Tableau) dashboard and an equivalent Excel dashboard using PivotTables & Power Query.  
+- **Portfolio Miniâ€‘Project:** A combined â€œSales Analysisâ€ miniâ€‘project (SQL â†’ pandas â†’ stats â†’ visualisation) that can be showcased in interviews or a portfolio.  
+
+*Riya now has a solid, jobâ€‘ready foundation in dataâ€‘analysis tools and techniques.* ðŸš€"

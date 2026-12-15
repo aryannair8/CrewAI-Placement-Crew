@@ -1,0 +1,9 @@
+
+===== SEQUENTIAL finished in 178.9s =====
+Usage metrics: total_tokens=12651 prompt_tokens=5127 cached_prompt_tokens=0 completion_tokens=7524 reasoning_tokens=0 cache_creation_tokens=0 successful_requests=9
+Plan saved to: C:\Users\Aryan Nair\OneDrive\Desktop\Agentic AI\CrewAI-Placement-Crew\outputs\riya_plan.md
+
+Callback trace:
+[10:49:47] TASK DONE  agent='Job Market Analyst' task='Extract top 5 skills' chars=868
+[10:49:49] TASK DONE  agent='Skill Gap Advisor' task='Skill gap analysis' chars=2544
+[10:49:52] TASK DONE  agent='Study Plan Coach' task='Two-week study plan' chars=4116
